@@ -1,6 +1,6 @@
 
 from fastapi import FastAPI
-from app.routers import tracking
+from .routers import tracking
 
 app = FastAPI(
     title="Email Tracking System",

@@ -8,8 +8,7 @@ from fastapi import APIRouter, HTTPException, Request
 from fastapi.responses import Response, RedirectResponse
 from pydantic import BaseModel, HttpUrl
 
-from app.database import supabase, BASE_URL
-
+from ..database import supabase, BASE_URL
 
 # =====================================================
 # ROUTER CONFIGURATION
