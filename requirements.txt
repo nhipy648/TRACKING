@@ -1,7 +1,5 @@
-
-fastapi
+﻿fastapi
 uvicorn
 python-dotenv
 supabase
 email-validator
-
